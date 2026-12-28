@@ -1,5 +1,7 @@
 # Forge
 
+*Part of [Jockkie Studio's](https://www.jockkie.com) open-source skills. I do the geeking. You get the easy part.*
+
 A decision-preparation discipline for AI agents. Forge does not decide. It reads until saturation, compresses to a pattern, holds perspectives that could reach different conclusions, attacks its own synthesis, and then hands a prepared choice to the person who has to live with it.
 
 Most AI work fails because the model acts before it has learned. It produces a summary where a pattern was needed, picks the first option where the best one was needed, and sounds confident where it should have been accurate. Forge is the discipline against that.
@@ -10,7 +12,13 @@ Most AI work fails because the model acts before it has learned. It produces a s
 
 Forge is a plain Agent Skill: a folder with a `SKILL.md` carrying `name` and `description` in YAML frontmatter, plus reference files loaded on demand. It uses no runtime-specific frontmatter fields, so it loads anywhere the format is supported.
 
-Clone or copy the `forge/` directory into whichever directory your agent scans for skills. Keep the folder named `forge`, because the spec requires the folder name and the `name` field to match.
+The repository is called `forge-skill`. The folder has to be named `forge`, because the spec requires the folder name and the `name` field in `SKILL.md` to match. Clone the repository straight into a folder named `forge` where your agent scans for skills:
+
+```
+git clone https://github.com/Jockkie/forge-skill ~/.claude/skills/forge
+```
+
+To copy instead of clone, copy the contents of the repository into a folder named `forge`. The table below gives the location per runtime; swap `~/.claude/skills/forge` for the row that fits.
 
 | Runtime | Location |
 |---|---|
@@ -39,6 +47,8 @@ forge/
 └── templates/
     └── cycle-state-template.md    # starting point for the state files
 ```
+
+In the `forge-skill` repository the same files sit in the root; the clone puts them in `forge/`.
 
 Forge follows the recommended layout from the specification, with reference material under `references/`. `SKILL.md` carries the trigger conditions, the capability probe, the cycle, and the interruptors. Everything else is read only when needed, so installing Forge costs little context until it actually runs.
 
@@ -80,6 +90,29 @@ Do not copy this as a procedure. The properties are the standard and the order i
 Named after Aulë's Forge in Tolkien's legendarium. Mairon, the ablest of Aulë's Maiar, learned everything there before he chose, and chose badly. That is the point rather than an awkward detail: the forge grants capability, not direction.
 
 The forge is not the work. The work is what the maker makes with what the forge produced.
+
+## The other skills
+
+| Skill | For |
+|-------|-----|
+| [Edit Anything](https://github.com/Jockkie/edit-anything) | Anyone who needs a video finished |
+| [Copywrite Me](https://github.com/Jockkie/copywrite-me) | Anyone who needs a text that sells |
+| [Market This](https://github.com/Jockkie/market-this) | Owners and makers who need more customers |
+| [Consult Anything](https://github.com/Jockkie/consult-anything) | Owners and managers whose business is stuck |
+| [Find My Ikigai](https://github.com/Jockkie/find-my-ikigai) | Anyone looking for what makes life worth living |
+| [Align My Astro](https://github.com/Jockkie/align-my-astro) | Anyone who likes a daily reflection |
+
+## Need a human?
+
+Forge is made by Jock Oosterveer (Jockkie Studio): AI films and images that match your product, and AI set up with your team, from 1 laptop near Rotterdam. When a decision needs a person, Jockkie Studio is one of the options: helicopter view, project management and workflows, process improvement, change and innovation, go-to-market, AI implementation.
+
+## Contact and support
+
+- Website: https://www.jockkie.com
+- Email: info@jockkie.com
+- The skill is free. If it helped you: https://buymeacoffee.com/jockkie
+
+Did it help you? A star helps the next person find it.
 
 ## Licence
 
