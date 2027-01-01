@@ -1,3 +1,4 @@
-FORGE-LOCAL.md
 .forge/
 .DS_Store
+__pycache__/
+*.pyc

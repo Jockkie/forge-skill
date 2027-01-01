@@ -13,15 +13,14 @@ Six roles. Each is a stance with its own question, not a mood.
 
 ## Selection rule
 
-Per cycle, select three under three constraints:
+Per cycle, select three:
 
-- At least one from {Advocate, Opponent}.
-- At least one from {Historian, Practitioner, Economist, Outsider}.
-- No perspective repeats from the immediately preceding cycle on related work.
+- at least one from {Advocate, Opponent};
+- at least one from {Historian, Practitioner, Economist, Outsider};
+- no perspective repeats from the immediately preceding cycle on related work;
+- coverage: across any four consecutive cycles all six must have appeared. If one has not, it is forced into the next selection. This is checkable against the project page's *Perspectives* lines; random assignment is not.
 
-Coverage check: across any four consecutive cycles all six must have appeared. If one has not, it is forced into the next selection. This is checkable against `cycle-log.md`, which random assignment is not.
-
-Record the three used in the cycle log. That record is what makes the rule enforceable rather than aspirational.
+Three variations of one view is not three perspectives. If two would reach the same conclusion, replace one.
 
 ## Single-agent operation
 
@@ -31,16 +30,12 @@ Without subagents, hold the three sequentially. Write each one out under its lab
 
 With subagents, one perspective per agent is stronger than one agent performing three, because a specialised agent goes deeper and cannot see the others' output.
 
-Every spawned subagent must receive, in its context: the pattern sentence, the relevant slice of the user pattern cache, the relevant catalog entries, and its assigned perspective. A subagent without these produces work that fails the fit check and has to be redone.
+Every spawned subagent receives, in its context: the pattern sentence or the material to compress, the relevant slice of the project page (words, example, done, decisions), the relevant lessons from postmortem-this, and its assigned perspective. A subagent without these produces work that fails the fit check and has to be redone.
 
 No subagent reports completion without evidence. Not "the file is written" but "the file is written, here is what running it produced". This is the verification half of Forge and it is not optional in delegated work, where the parent cannot see what happened.
 
 The parent synthesises. Subagents hold perspectives; they do not choose. The parent checks the output rather than trusting the report.
 
-## Failure catalog across agents
+## Lessons across agents
 
-One shared file, append-only. Every entry stamped with agent identifier and timestamp. Nobody rewrites or reorders existing entries; conflicts are avoided by never editing what is already there rather than by locking.
-
-Reads are cheap and unrestricted: read the whole file, filter by domain tag. Shared beats per-agent because a failure by one agent should make every other agent smarter, which is the only mechanism in Forge that compounds.
-
-If a runtime cannot write persistently, entries are held in-session and handed to the user as text at the end. Silently skipping the catalog is the failure mode this rule exists to prevent.
+One shared entrance: postmortem-this. Every agent reads the index before step 3 and writes lessons through the same skill, in the same if-then form. The page links the lessons it used. No per-agent copy of the lesson list, because two lists drift apart.
