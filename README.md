@@ -94,6 +94,8 @@ Do not copy this as a procedure. The properties are the standard and the order i
 
 Named after Aulë's Forge in Tolkien's legendarium. Mairon, the ablest of Aulë's Maiar, learned everything there before he chose, and chose badly. That is the point rather than an awkward detail: the forge grants capability, not direction.
 
+The way of working is also inspired by how [Lauren Tan](https://github.com/poteto), [Matt Pocock](https://github.com/mattpocock), [Andrej Karpathy](https://github.com/karpathy) and others work with AI.
+
 The forge is not the work. The work is what the maker makes with what the forge produced.
 
 ## The other skills
